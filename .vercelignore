@@ -1,0 +1,9 @@
+respaldos
+capturas
+review
+node_modules
+dist
+*.tar.gz
+index.html_respaldo_*
+
+videos

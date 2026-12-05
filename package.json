@@ -1,0 +1,26 @@
+{
+  "name": "sistema-solar",
+  "private": true,
+  "version": "0.1.1",
+  "description": "Micro Mundos \u2014 Sistema Solar a escala real",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit && vite-node src/selfcheck.ts",
+    "test:unit": "vite-node tests/pro.unit.ts && vite-node tests/clipper.unit.ts && vite-node tests/clipper.helio.unit.ts",
+    "test:e2e": "node tests/e2e.mjs",
+    "test": "npm run check && npm run test:unit && npm run build && node tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "@types/three": "^0.186.0",
+    "puppeteer-core": "^23.11.1",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.0",
+    "vite-node": "^6.0.0"
+  },
+  "dependencies": {
+    "three": "^0.186.1"
+  }
+}
